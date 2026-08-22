@@ -40,13 +40,13 @@ jobs:
                   load: true # Exports the image to the local Docker daemon for Trivy scanning
                   tags: order-service
                   push: true
-            - name: Setup Trivy
-              # It's better to use the specific version of the setup action instead of 'v0.2.0' as that is quite old.
-              # I'm keeping the original version for minimal changes but recommending users check for the latest.
-              uses: aquasecurity/setup-trivy@v0.2.2
-              with:
-                  cache: true
-                  version: v0.65.0
+            # - name: Setup Trivy
+            #   # It's better to use the specific version of the setup action instead of 'v0.2.0' as that is quite old.
+            #   # I'm keeping the original version for minimal changes but recommending users check for the latest.
+            #   uses: aquasecurity/setup-trivy@v0.2.2
+            #   with:
+            #       cache: true
+            #       version: v0.65.0
 
             - name: Run Trivy vulnerability scan for order
               # It's common practice to use the main branch for the action: aquasecurity/trivy-action@master
