@@ -1,4 +1,4 @@
-name: "developer  workflow"
+name: "rel  workflow"
 
 on:
     push:
