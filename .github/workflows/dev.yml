@@ -38,7 +38,7 @@ jobs:
               with:
                   context: ./src/order-service
                   load: true # Exports the image to the local Docker daemon for Trivy scanning
-                  tags: order-service
+                  tags: sainathareddy/order-service
                   push: true
             # - name: Setup Trivy
             #   # It's better to use the specific version of the setup action instead of 'v0.2.0' as that is quite old.
@@ -62,7 +62,7 @@ jobs:
               with:
                   context: ./src/product-service
                   load: true
-                  tags: product-service
+                  tags: sainathareddy/product-service
                   push: true  
             - name: Run Trivy vulnerability scan for product
               uses: aquasecurity/trivy-action@master
@@ -77,7 +77,7 @@ jobs:
               with:
                   context: ./src/store-front
                   load: true
-                  tags: store-front
+                  tags: sainathareddy/store-front
                   push: true  
             - name: Run Trivy vulnerability scan for store
               uses: aquasecurity/trivy-action@master
